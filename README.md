@@ -5,7 +5,7 @@ Proyek ini mendalami teknik **Market Basket Analysis** untuk memahami pola pembe
 ## 🚀 Navigasi Proyek
 Silakan pilih bagian yang ingin Anda jelajahi:
 
-* [**Chapter 1: Initial Analysis & Custom Insights**](chapter_1/README.md)
+* [**Chapter 1: Initial Analysis & Custom Insights**](https://github.com/Mario2882/Market-Basket-Analysis/tree/main/chapter_1)
   - Fokus: Analisis awal, pembersihan data, serta eksplorasi visualisasi distribusi produk unik (analisis mandiri).
 * [**Chapter 2: Advanced Tutoring**](chapter_2/README.md)
   - Fokus: Implementasi algoritma Market Basket Analysis sesuai kurikulum materi.
