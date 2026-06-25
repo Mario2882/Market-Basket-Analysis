@@ -47,3 +47,15 @@ Visualisasi awal memberikan konteks mengenai produk mana saja yang memiliki trak
 * Matplotlib
 * Seaborn
 * Jupyter Notebook
+---
+
+## 🤝 Let's Connect and Collaborate!
+Proyek ini dikembangkan sebagai bagian dari portofolio implementasi *Data Science* pada sektor *Retail & E-commerce*. Seluruh metodologi dan aturan asosiasi yang dihasilkan dapat disesuaikan dengan skala dataset yang lebih besar.
+
+Terima kasih banyak sudah mampir ke proyek Market Basket Analysis ini! Kalau Anda punya pertanyaan, ingin berdiskusi seputar data mining, atau tertarik untuk kolaborasi proyek cadas lainnya, jangan ragu buat colek saya di sini:
+
+* **LinkedIn**: [Mario Baswara](https://www.linkedin.com/in/mario-baswara/)
+* **Email**: [Mario](mailto:gombes.28@gmail.com)
+* **GitHub**: [@Mario2882](https://github.com/Mario2882)
+
+*Keep coding, keep analyzing, and let the data tell the story!* ☕🚀
