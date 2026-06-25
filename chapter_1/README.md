@@ -32,6 +32,7 @@ Tahap awal pengerjaan proyek Market Basket Analysis. Fokus utama adalah menyiapk
    * Terdapat produk-produk yang mendominasi transaksi dibanding produk lainnya.
 2. Kesiapan Data
    * Dataset sudah bersih dan siap digunakan untuk tahap implementasi algoritma MBA.
+---
 ## 💡Kesimpulan
 Tahap ini berhasil menyiapkan dataset yang clean dan siap pakai. 
 Visualisasi awal memberikan konteks mengenai produk mana saja yang memiliki traksi tinggi, yang nantinya akan menarik untuk dianalisis asosiasinya di tahap Chapter 2.
