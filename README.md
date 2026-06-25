@@ -7,7 +7,7 @@ Silakan pilih bagian yang ingin Anda jelajahi:
 
 * [**Chapter 1: Initial Analysis & Custom Insights**](https://github.com/Mario2882/Market-Basket-Analysis/tree/main/chapter_1)
   - Fokus: Analisis awal, pembersihan data, serta eksplorasi visualisasi distribusi produk unik (analisis mandiri).
-* [**Chapter 2: Advanced Tutoring**](chapter_2/README.md)
+* [**Chapter 2: Apriori Algorithm**](https://github.com/Mario2882/Market-Basket-Analysis/tree/main/chapter_2)
   - Fokus: Implementasi algoritma Market Basket Analysis sesuai kurikulum materi.
 
 ## ⚙️ Setup & Requirements
